@@ -1,0 +1,14 @@
+@MinimalApi_HostAddress = https://localhost:7045
+
+GET {{MinimalApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{MinimalApi_HostAddress}}/stocks
+
+###
+
+POST {{MinimalApi_HostAddress}}/stocks
+
+###
