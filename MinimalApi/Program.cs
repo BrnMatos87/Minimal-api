@@ -6,7 +6,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerDocumentation();
 
 #region [DI]
-builder.Services.AddScoped<IStockService, StockService>();
+builder.Services.AddSingleton<IStockService, StockService>();
 #endregion
 
 var app = builder.Build();
